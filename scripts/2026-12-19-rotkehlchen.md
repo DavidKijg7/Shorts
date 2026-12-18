@@ -1,6 +1,6 @@
 # Short 2026-12-19 – Rotkehlchen „Pip“
 
-Status: **approved 2026-12-18**, ready to produce
+Status: **approved 2026-12-18**, produced → `videos/2026-12-19-rotkehlchen.mp4` (renderer: `tools/robin_short.py`)
 
 Hook formula: The Warning (hookscore 70, scored on the English translation)
 
