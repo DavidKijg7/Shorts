@@ -1,5 +1,7 @@
 # Short 2026-12-19 – Rotkehlchen „Pip“
 
+Status: **approved 2026-12-18**, ready to produce
+
 Hook formula: The Warning (hookscore 70, scored on the English translation)
 
 | # | Zeit | Sprechertext / Untertitel | ON SCREEN |
