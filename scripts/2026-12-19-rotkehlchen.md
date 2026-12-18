@@ -2,6 +2,8 @@
 
 Status: **approved 2026-12-18**, produced → `videos/2026-12-19-rotkehlchen.mp4` (renderer: `tools/robin_short.py`)
 
+YouTube: https://www.youtube.com/watch?v=YMkKG16WWxY (private, scheduled 2026-12-19 17:00 Europe/Berlin)
+
 Hook formula: The Warning (hookscore 70, scored on the English translation)
 
 | # | Zeit | Sprechertext / Untertitel | ON SCREEN |
