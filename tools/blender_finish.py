@@ -20,6 +20,9 @@ with wave.open(wav) as w:
 nz = np.nonzero(np.abs(a) > 300)[0]; a = a[nz[0]: nz[-1] + 400]
 LEAD = 0.35
 speech = len(a) / sr
+if LEAD + speech + 0.6 > dur:  # hold the last frame so the sentence is not cut off
+    extra = int((LEAD + speech + 0.6 - dur) * FPS) + 1
+    frames += [frames[-1]] * extra; dur = len(frames) / FPS
 track = np.zeros(int(dur * sr), np.float32)
 s0 = int(LEAD * sr); track[s0:s0 + len(a)] = a[: len(track) - s0]
 track = track / max(1, np.abs(track).max()) * 0.85 * 32767
