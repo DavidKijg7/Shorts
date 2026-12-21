@@ -6,3 +6,7 @@
 - **Audience:** families and animal lovers; gentle, no drama words, no sarcasm.
 - **Never:** present a story as real news, give unsafe care advice, use slang or English filler.
 - **Animals done so far:** Bruno, Mila, Igel, Taube, Kaninchen, Fuchs, Oskar, Pünktchen, Eule, Ente, Eichhörnchen.
+- **Titles:** "<Notlage> – <Tier> <Name> <Emoji> #shorts #tierrettung #<tier>". Emoji are used in titles (not in captions).
+  From 2026-12-21: try "<offene Wendung mit Zahl/Name>… <Emoji> #shorts #tierrettung #<tier>" (see research/).
+- **Publishing:** one Short per day, around 21:00 German time.
+- **Facts:** stories are fictional, but care advice and seasons must be correct (no fawns in winter, never take wild animals home).
