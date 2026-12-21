@@ -1,0 +1,66 @@
+
+  181 videos across 11 channels, outliers at 2.0x or better
+
+    24.80x     31,000  vs     1,250 median   Tiergeschichten (Video If your cat approaches you LIKE THIS, it says a lot 
+            Unclassified
+    24.16x    302,000  vs    12,500 median   Pfoten Geschichten (Vi This 140-pound Cane Corso believes he is her man - s
+            I Tried It
+    23.01x  1,409,990  vs    61,279 median   pawsflare (Suche)      Zwei zitternde Welpen am Straßenrand – Ein Mann sche
+            Unclassified
+    14.40x     18,000  vs     1,250 median   Tiergeschichten (Video The 7 acts of love your cat will want from you her w
+            Unclassified
+    13.18x    290,000  vs    22,000 median   pawsflare (Videos)     My Dog Brought Home a Stray Puppy… His Owner Didn't 
+            Unclassified
+    12.00x     15,000  vs     1,250 median   Tiergeschichten (Video 14 human foods that solve almost every cat problem (
+            The Statistic
+    10.85x      6,100  vs       562 median   Animal Rescue World Wi Animals, that asked People for help
+            Unclassified
+    10.59x    233,000  vs    22,000 median   pawsflare (Videos)     A Skeleton-Thin Dog Appeared at My Door… He Was Star
+            Unclassified
+     9.91x    123,702  vs    12,480 median   Rettung von Pfoten (Su Sie gaben diesen Kater zurück … weil er einfach zu v
+            Unclassified
+     9.77x    215,000  vs    22,000 median   pawsflare (Videos)     Found Almost Frozen in the Snow, This Elderly Dog Fi
+            Unclassified
+     9.57x    134,000  vs    14,000 median   Saving Paws (Videos)   💖 I adopted a cat that only had 24 hours to live... 
+            Unclassified
+     8.96x    112,000  vs    12,500 median   Pfoten Geschichten (Vi This 70kg Mastiff thinks the baby is his puppy - he 
+            The Impossible Claim
+     8.72x    109,000  vs    12,500 median   Pfoten Geschichten (Vi This 200 pound mastiff thinks he's her friend - she'
+            Unclassified
+     8.08x    101,000  vs    12,500 median   Pfoten Geschichten (Vi 59 kg Rottweiler has been sleeping in her bed for 2 
+            The List
+     7.86x    110,000  vs    14,000 median   Saving Paws (Videos)   He never wanted another cat – until a frightened ser
+            The Impossible Claim
+     6.80x     85,000  vs    12,500 median   Pfoten Geschichten (Vi She rescued a 6kg puppy - today he weighs 52kg and w
+            Unclassified
+     6.64x     93,000  vs    14,000 median   Saving Paws (Videos)   This cat was left behind during a move – then he jum
+            Unclassified
+     6.60x         33  vs         5 median   Fusion Toons (Videos)  Buried in a Snowdrift! Tiny Fox Cub Rescue Story | 3
+            The Insider
+     6.56x     82,000  vs    12,500 median   Pfoten Geschichten (Vi A family took in the German Shepherd that nobody wan
+            Unclassified
+     5.93x     83,000  vs    14,000 median   Saving Paws (Videos)   This stray cat got a job at the auto repair shop – a
+            Unclassified
+     5.52x      3,100  vs       562 median   Animal Rescue World Wi He was only called the "tick dog" and everyone was d
+            Unclassified
+     4.80x      2,700  vs       562 median   Animal Rescue World Wi Animals, that asked People for help #15
+            Unclassified
+     4.64x     58,000  vs    12,500 median   Pfoten Geschichten (Vi Everyone laughed when she drove 4 hours for a German
+            Unclassified
+     4.35x     54,245  vs    12,480 median   Rettung von Pfoten (Su Sie sollte nur vorübergehend bleiben –doch Penny wur
+            Unclassified
+     4.19x    257,014  vs    61,279 median   pawsflare (Suche)      Von einem Fuchs gejagt, rannte ein Rehkitz zu Mensch
+            Unclassified
+
+  skipped 3 channel(s) with under 4 videos collected - a median off one or
+  two videos is not a median: Tiergeschichten (Suche) (2), Pfoten Geschichten (Suche) (1), Tierrettung Weltweit (Suche) (2)
+
+  formulas among the outliers
+    36x  Unclassified
+     2x  The Impossible Claim
+     2x  The List
+     2x  The Question
+     1x  I Tried It
+     1x  The Statistic
+     1x  The Insider
+
