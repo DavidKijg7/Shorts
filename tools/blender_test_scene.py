@@ -259,6 +259,8 @@ if STILL:
     sc.frame_set(RFRAME); r.filepath = os.path.join(OUT, "still.png")
     bpy.ops.render.render(write_still=True)
 else:
+    if "--start" in args: sc.frame_start = int(args[args.index("--start") + 1])
+    if "--end" in args: sc.frame_end = int(args[args.index("--end") + 1])
     r.filepath = os.path.join(OUT, "frames", "f_"); r.image_settings.file_format = "PNG"
     bpy.ops.render.render(animation=True)
 print("RENDER DONE")
