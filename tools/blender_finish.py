@@ -14,10 +14,17 @@ dur = len(frames) / FPS
 
 # narration
 tmp = tempfile.mkdtemp(); wav = os.path.join(tmp, "v.wav")
-subprocess.run(["pico2wave", "-l", "de-DE", "-w", wav, text], check=True)
+try:  # natural neural voice; fall back to pico if the voice service is unreachable
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from tts import say
+    mp3 = os.path.join(tmp, "v.mp3"); say("de-DE-SeraphinaMultilingualNeural", text, mp3, rate="+4%")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ac", "1", "-ar", "48000", wav], check=True)
+except Exception as e:
+    print("neural voice failed, using pico:", e)
+    subprocess.run(["pico2wave", "-l", "de-DE", "-w", wav, text], check=True)
 with wave.open(wav) as w:
     sr = w.getframerate(); a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32)
-nz = np.nonzero(np.abs(a) > 300)[0]; a = a[nz[0]: nz[-1] + 400]
+nz = np.nonzero(np.abs(a) > 200)[0]; a = a[nz[0]: nz[-1] + 400]
 LEAD = 0.35
 speech = len(a) / sr
 if LEAD + speech + 0.6 > dur:  # hold the last frame so the sentence is not cut off
